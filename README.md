@@ -2,22 +2,24 @@
 
 > Krea 2 电影感光影 LoRA —— 修复服饰与阴阳脸缺陷，画面更有秩序、更整洁干净
 
+**2026-12-23 起免费开放下载** —— 四档文件已提供（见下表）。
 [English](README.en.md) ｜ 简体中文
 
-## 状态：预售中（2026-12-16 → 2026-12-22）
+## 下载
 
-- **预售期**：2026-12-16 至 2026-12-22，Civitai 站内 **2500 Buzz**；
-- **2026-12-23 起免费**：届时本仓库发布 4 个档位的权重文件（Release + 文档同步更新）；
-- **本仓库目前不含权重文件**，仅提供说明与使用指南；预售期请到 Civitai 购买 / 提前体验。
+| 档位 | 文件（GitHub Release，ASCII 名） | 大小 | SHA-256 |
+| --- | --- | ---: | --- |
+| r128（完整） | `krea2_auroraNostalgia-AURORAL-1.3.safetensors` | 872 MB | `DC87705D07C57DAB54591730E9DD5671F24E39D568625EAE3170AA49EC89CE4F` |
+| r64 | `krea2_auroraNostalgia-AURORAL-1.3_r64.safetensors` | 436 MB | `EE9CB6A9D137D3D62E4041C0020EE5D5F0A2A27CAD136EAE3F716EABBD15ADBA` |
+| r32 | `krea2_auroraNostalgia-AURORAL-1.3_r32.safetensors` | 218 MB | `A4134FC0B6FF4EFDC8FD7B0D89338DA7B8ED64CFD1D638A6ACF3FD195019171A` |
+| r16 | `krea2_auroraNostalgia-AURORAL-1.3_r16.safetensors` | 109 MB | `92E512E5C7095D39E9F31F73C738E4F720F83E01816C8F9CF1845B1EA4CC3A7C` |
 
-### 购买 / 获取渠道
+**只加载一个文件，不要叠加。**
 
-- **Civitai 站内（预售 2500 Buzz，7 天后免费）**：<https://civitai.com/models/3001800?modelVersionId=3518667>
-- **独立站（货摊，支持支付宝 / 微信支付，文件获取更方便）**：<https://auroral.wsells.com/>
-- **小红书**：搜索「云霄天宫」→ <https://xhslink.com/o/4DNdcv0H70L>
-- **作者直购**：C 站私信 [@qingjiubenqing](https://civitai.com/user/qingjiubenqing)，或 QQ / 邮箱 1907927628@qq.com
-
-> 预售期购买 = 支持作者 + 提前 7 天拿到 v1.3；不着急的话，2026-12-23 起免费下载即可。
+下载地址：
+- **GitHub Release**（ASCII 文件名，SHA-256 与上表一致）：<https://github.com/AURORAL793/AURORAL-Nostalgia-v1.3/releases/tag/v1.3>
+- **Hugging Face**（中文原名，与 Civitai 一致）：<https://huggingface.co/wangyunf/AURORAL-Nostalgia-v1.3> ｜ 国内镜像：<https://hf-mirror.com/wangyunf/AURORAL-Nostalgia-v1.3>
+- **Civitai**：<https://civitai.com/models/3001800?modelVersionId=3518667>
 
 ## 本次修复与提升
 
@@ -34,18 +36,7 @@
 | v1.0 | 初代双风格（动漫 / 写实） | 免费 |
 | v1.1 | 双风格优化（推荐免费版） | 免费 |
 | v1.2 | 半写实锁定变体 | 1000 Buzz |
-| **v1.3** | **修复服饰 / 阴阳脸 + 质感升级** | **预售 2500 Buzz；2026-12-23 起免费** |
-
-## 文件档位（2026-12-23 起提供）
-
-| 档位 | 大小 | 说明 |
-| --- | ---: | --- |
-| r128 | 872 MB | 完整权重，出大图 / 特写优先 |
-| r64 | 436 MB | 推荐日常使用，体积减半，画面几乎无差别 |
-| r32 | 218 MB | 轻量档，适合低显存 / 批量 |
-| r16 | 109 MB | 最小档，草稿 / 极低显存 |
-
-只加载一个文件，不要叠加。
+| **v1.3** | **修复服饰 / 阴阳脸 + 质感升级** | **免费（2026-12-23 起）** |
 
 ## 用法（Krea 2）
 

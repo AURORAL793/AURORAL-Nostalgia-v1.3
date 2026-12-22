@@ -2,22 +2,24 @@
 
 > Krea 2 cinematic-light LoRA — fixed outfit artifacts and split-face lighting defects; cleaner, more orderly image quality.
 
+**Free for everyone since 2026-12-23** — all four tiers are available below.
 [简体中文](README.md) ｜ English
 
-## Status: Early access (2026-12-16 → 2026-12-22)
+## Download
 
-- **Early access window**: 2026-12-16 through 2026-12-22, **2500 Buzz** on Civitai;
-- **Free from 2026-12-23**: the four weight tiers will be published in this repository (Release + docs) on that date;
-- **This repository currently contains no weight files** — only documentation and usage notes. During early access, get v1.3 on Civitai.
+| Tier | File (GitHub Release, ASCII name) | Size | SHA-256 |
+| --- | --- | ---: | --- |
+| r128 (full) | `krea2_auroraNostalgia-AURORAL-1.3.safetensors` | 872 MB | `DC87705D07C57DAB54591730E9DD5671F24E39D568625EAE3170AA49EC89CE4F` |
+| r64 | `krea2_auroraNostalgia-AURORAL-1.3_r64.safetensors` | 436 MB | `EE9CB6A9D137D3D62E4041C0020EE5D5F0A2A27CAD136EAE3F716EABBD15ADBA` |
+| r32 | `krea2_auroraNostalgia-AURORAL-1.3_r32.safetensors` | 218 MB | `A4134FC0B6FF4EFDC8FD7B0D89338DA7B8ED64CFD1D638A6ACF3FD195019171A` |
+| r16 | `krea2_auroraNostalgia-AURORAL-1.3_r16.safetensors` | 109 MB | `92E512E5C7095D39E9F31F73C738E4F720F83E01816C8F9CF1845B1EA4CC3A7C` |
 
-### Where to get it
+**Load exactly one file — do not stack them.**
 
-- **Civitai (2500 Buzz during early access; free from 12-23)**: <https://civitai.com/models/3001800?modelVersionId=3518667>
-- **Store (China, Alipay / WeChat Pay, easier file delivery)**: <https://auroral.wsells.com/>
-- **Xiaohongshu / RED**: search 「云霄天宫」 → <https://xhslink.com/o/4DNdcv0H70L>
-- **Direct from the author**: message [@qingjiubenqing](https://civitai.com/user/qingjiubenqing) on Civitai, or QQ / email 1907927628@qq.com
-
-> Buying during early access = supporting the author + getting v1.3 seven days early. Otherwise just wait for the free release on 2026-12-23.
+Where to download:
+- **GitHub Release** (ASCII filenames, same SHA-256 as above): <https://github.com/AURORAL793/AURORAL-Nostalgia-v1.3/releases/tag/v1.3>
+- **Hugging Face** (original Chinese filenames): <https://huggingface.co/wangyunf/AURORAL-Nostalgia-v1.3> ｜ China mirror: <https://hf-mirror.com/wangyunf/AURORAL-Nostalgia-v1.3>
+- **Civitai**: <https://civitai.com/models/3001800?modelVersionId=3518667>
 
 ## Fixes & improvements in v1.3
 
@@ -34,18 +36,7 @@
 | v1.0 | Original dual-style (anime / realistic) | Free |
 | v1.1 | Dual-style refinement (recommended free version) | Free |
 | v1.2 | Semi-realism locked variant | 1000 Buzz |
-| **v1.3** | **Outfit / split-face fixes + quality upgrade** | **2500 Buzz early access; free from 2026-12-23** |
-
-## File tiers (available from 2026-12-23)
-
-| Tier | Size | Notes |
-| --- | ---: | --- |
-| r128 | 872 MB | Full weights; best for large images / close-ups |
-| r64 | 436 MB | Recommended daily driver; half the size, visually almost identical |
-| r32 | 218 MB | Light tier for low VRAM / batches |
-| r16 | 109 MB | Smallest; drafts / very low VRAM |
-
-Load exactly one file — do not stack them.
+| **v1.3** | **Outfit / split-face fixes + quality upgrade** | **Free (since 2026-12-23)** |
 
 ## Usage (Krea 2)
 

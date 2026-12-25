@@ -14,7 +14,7 @@
 | r32 | `krea2_auroraNostalgia-AURORAL-1.3_r32.safetensors` | 218 MB | `A4134FC0B6FF4EFDC8FD7B0D89338DA7B8ED64CFD1D638A6ACF3FD195019171A` |
 | r16 | `krea2_auroraNostalgia-AURORAL-1.3_r16.safetensors` | 109 MB | `92E512E5C7095D39E9F31F73C738E4F720F83E01816C8F9CF1845B1EA4CC3A7C` |
 
-**Load exactly one file — do not stack them.**
+**Load exactly one file — do not stack them. r128 (full weights) is recommended for best quality.**
 
 Where to download:
 - **GitHub Release** (ASCII filenames, same SHA-256 as above): <https://github.com/AURORAL793/AURORAL-Nostalgia-v1.3/releases/tag/v1.3>
